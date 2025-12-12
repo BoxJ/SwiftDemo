@@ -7,60 +7,80 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		F17854EA2ED5575D00966777 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = F17854E92ED5575D00966777 /* Alamofire */; };
-		F18B59472EDD6805001FD485 /* RxMoya in Frameworks */ = {isa = PBXBuildFile; productRef = F18B59462EDD6805001FD485 /* RxMoya */; };
+		5C9A8FE95B4E04C9A2A9117E /* libPods-BoxSwift.a in Frameworks */ = {isa = PBXBuildFile; fileRef = C552DD7CA2C9771BD4091E96 /* libPods-BoxSwift.a */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		F17854D02ED555C000966777 /* SwiftDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E43389B83916235E84A6D5B /* Pods-BoxSwift.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BoxSwift.release.xcconfig"; path = "Target Support Files/Pods-BoxSwift/Pods-BoxSwift.release.xcconfig"; sourceTree = "<group>"; };
+		9C0B9F4CA578C8A589BE778C /* Pods-BoxSwift.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BoxSwift.debug.xcconfig"; path = "Target Support Files/Pods-BoxSwift/Pods-BoxSwift.debug.xcconfig"; sourceTree = "<group>"; };
+		C552DD7CA2C9771BD4091E96 /* libPods-BoxSwift.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-BoxSwift.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F15F47F12EEBEC2C003E941B /* BoxSwift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BoxSwift.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		F17854E22ED555C200966777 /* Exceptions for "SwiftDemo" folder in "SwiftDemo" target */ = {
+		F15F48032EEBEC2D003E941B /* Exceptions for "BoxSwift" folder in "BoxSwift" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = F17854CF2ED555C000966777 /* SwiftDemo */;
+			target = F15F47F02EEBEC2C003E941B /* BoxSwift */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		F17854D22ED555C000966777 /* SwiftDemo */ = {
+		F15F47F32EEBEC2C003E941B /* BoxSwift */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				F17854E22ED555C200966777 /* Exceptions for "SwiftDemo" folder in "SwiftDemo" target */,
+				F15F48032EEBEC2D003E941B /* Exceptions for "BoxSwift" folder in "BoxSwift" target */,
 			);
-			path = SwiftDemo;
+			path = BoxSwift;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		F17854CD2ED555C000966777 /* Frameworks */ = {
+		F15F47EE2EEBEC2C003E941B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F18B59472EDD6805001FD485 /* RxMoya in Frameworks */,
-				F17854EA2ED5575D00966777 /* Alamofire in Frameworks */,
+				5C9A8FE95B4E04C9A2A9117E /* libPods-BoxSwift.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		F17854C72ED555C000966777 = {
+		3879666D4E7921B2DB540A71 /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				F17854D22ED555C000966777 /* SwiftDemo */,
-				F17854D12ED555C000966777 /* Products */,
+				9C0B9F4CA578C8A589BE778C /* Pods-BoxSwift.debug.xcconfig */,
+				5E43389B83916235E84A6D5B /* Pods-BoxSwift.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		BF36DD847A91EF0B4AFDDFFF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C552DD7CA2C9771BD4091E96 /* libPods-BoxSwift.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F15F47E82EEBEC2C003E941B = {
+			isa = PBXGroup;
+			children = (
+				F15F47F32EEBEC2C003E941B /* BoxSwift */,
+				F15F47F22EEBEC2C003E941B /* Products */,
+				3879666D4E7921B2DB540A71 /* Pods */,
+				BF36DD847A91EF0B4AFDDFFF /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
-		F17854D12ED555C000966777 /* Products */ = {
+		F15F47F22EEBEC2C003E941B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				F17854D02ED555C000966777 /* SwiftDemo.app */,
+				F15F47F12EEBEC2C003E941B /* BoxSwift.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -68,70 +88,64 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		F17854CF2ED555C000966777 /* SwiftDemo */ = {
+		F15F47F02EEBEC2C003E941B /* BoxSwift */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = F17854E32ED555C200966777 /* Build configuration list for PBXNativeTarget "SwiftDemo" */;
+			buildConfigurationList = F15F48042EEBEC2D003E941B /* Build configuration list for PBXNativeTarget "BoxSwift" */;
 			buildPhases = (
-				F17854CC2ED555C000966777 /* Sources */,
-				F17854CD2ED555C000966777 /* Frameworks */,
-				F17854CE2ED555C000966777 /* Resources */,
+				689FE38BAF9C42283337F82C /* [CP] Check Pods Manifest.lock */,
+				F15F47ED2EEBEC2C003E941B /* Sources */,
+				F15F47EE2EEBEC2C003E941B /* Frameworks */,
+				F15F47EF2EEBEC2C003E941B /* Resources */,
+				CE4BAA0CB7F2FB0170BCE664 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				F17854D22ED555C000966777 /* SwiftDemo */,
+				F15F47F32EEBEC2C003E941B /* BoxSwift */,
 			);
-			name = SwiftDemo;
-			packageProductDependencies = (
-				F17854E92ED5575D00966777 /* Alamofire */,
-				F18B59462EDD6805001FD485 /* RxMoya */,
-			);
-			productName = SwiftDemo;
-			productReference = F17854D02ED555C000966777 /* SwiftDemo.app */;
+			name = BoxSwift;
+			productName = BoxSwift;
+			productReference = F15F47F12EEBEC2C003E941B /* BoxSwift.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		F17854C82ED555C000966777 /* Project object */ = {
+		F15F47E92EEBEC2C003E941B /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1620;
 				LastUpgradeCheck = 1620;
 				TargetAttributes = {
-					F17854CF2ED555C000966777 = {
+					F15F47F02EEBEC2C003E941B = {
 						CreatedOnToolsVersion = 16.2;
 					};
 				};
 			};
-			buildConfigurationList = F17854CB2ED555C000966777 /* Build configuration list for PBXProject "SwiftDemo" */;
+			buildConfigurationList = F15F47EC2EEBEC2C003E941B /* Build configuration list for PBXProject "BoxSwift" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = F17854C72ED555C000966777;
+			mainGroup = F15F47E82EEBEC2C003E941B;
 			minimizedProjectReferenceProxies = 1;
-			packageReferences = (
-				F17854E82ED5575D00966777 /* XCRemoteSwiftPackageReference "Alamofire" */,
-				F18B59452EDD6805001FD485 /* XCRemoteSwiftPackageReference "Moya" */,
-			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = F17854D12ED555C000966777 /* Products */;
+			productRefGroup = F15F47F22EEBEC2C003E941B /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				F17854CF2ED555C000966777 /* SwiftDemo */,
+				F15F47F02EEBEC2C003E941B /* BoxSwift */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		F17854CE2ED555C000966777 /* Resources */ = {
+		F15F47EF2EEBEC2C003E941B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -140,8 +154,50 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		689FE38BAF9C42283337F82C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-BoxSwift-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		CE4BAA0CB7F2FB0170BCE664 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-BoxSwift/Pods-BoxSwift-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-BoxSwift/Pods-BoxSwift-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-BoxSwift/Pods-BoxSwift-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
-		F17854CC2ED555C000966777 /* Sources */ = {
+		F15F47ED2EEBEC2C003E941B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -151,16 +207,18 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		F17854E42ED555C200966777 /* Debug */ = {
+		F15F48052EEBEC2D003E941B /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9C0B9F4CA578C8A589BE778C /* Pods-BoxSwift.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = KR4384PWHZ;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = SwiftDemo/Info.plist;
+				INFOPLIST_FILE = BoxSwift/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -171,25 +229,26 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				OTHER_LDFLAGS = "-ObjC";
-				PRODUCT_BUNDLE_IDENTIFIER = com.labsparkling.SwiftDemo;
+				PRODUCT_BUNDLE_IDENTIFIER = com.labsparkling.BoxSwift;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 6.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		F17854E52ED555C200966777 /* Release */ = {
+		F15F48062EEBEC2D003E941B /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5E43389B83916235E84A6D5B /* Pods-BoxSwift.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = KR4384PWHZ;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = SwiftDemo/Info.plist;
+				INFOPLIST_FILE = BoxSwift/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -200,16 +259,15 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				OTHER_LDFLAGS = "-ObjC";
-				PRODUCT_BUNDLE_IDENTIFIER = com.labsparkling.SwiftDemo;
+				PRODUCT_BUNDLE_IDENTIFIER = com.labsparkling.BoxSwift;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 6.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
-		F17854E62ED555C200966777 /* Debug */ = {
+		F15F48072EEBEC2D003E941B /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -272,7 +330,7 @@
 			};
 			name = Debug;
 		};
-		F17854E72ED555C200966777 /* Release */ = {
+		F15F48082EEBEC2D003E941B /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -331,57 +389,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		F17854CB2ED555C000966777 /* Build configuration list for PBXProject "SwiftDemo" */ = {
+		F15F47EC2EEBEC2C003E941B /* Build configuration list for PBXProject "BoxSwift" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F17854E62ED555C200966777 /* Debug */,
-				F17854E72ED555C200966777 /* Release */,
+				F15F48072EEBEC2D003E941B /* Debug */,
+				F15F48082EEBEC2D003E941B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		F17854E32ED555C200966777 /* Build configuration list for PBXNativeTarget "SwiftDemo" */ = {
+		F15F48042EEBEC2D003E941B /* Build configuration list for PBXNativeTarget "BoxSwift" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F17854E42ED555C200966777 /* Debug */,
-				F17854E52ED555C200966777 /* Release */,
+				F15F48052EEBEC2D003E941B /* Debug */,
+				F15F48062EEBEC2D003E941B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
-
-/* Begin XCRemoteSwiftPackageReference section */
-		F17854E82ED5575D00966777 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 5.10.2;
-			};
-		};
-		F18B59452EDD6805001FD485 /* XCRemoteSwiftPackageReference "Moya" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/Moya/Moya.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 15.0.3;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		F17854E92ED5575D00966777 /* Alamofire */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = F17854E82ED5575D00966777 /* XCRemoteSwiftPackageReference "Alamofire" */;
-			productName = Alamofire;
-		};
-		F18B59462EDD6805001FD485 /* RxMoya */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = F18B59452EDD6805001FD485 /* XCRemoteSwiftPackageReference "Moya" */;
-			productName = RxMoya;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = F17854C82ED555C000966777 /* Project object */;
+	rootObject = F15F47E92EEBEC2C003E941B /* Project object */;
 }

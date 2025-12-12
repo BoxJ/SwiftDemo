@@ -8,7 +8,6 @@
 import UIKit
 import Alamofire
 import Moya
-import RxMoya
 import RxSwift
 
 class ViewController: UIViewController {
